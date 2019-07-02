@@ -1,5 +1,5 @@
 ### `def  str2bool(v)`
-Converts the --train flag to a boolean
+Converts the `--train` flag to a boolean
 
 #### Parameters
 
